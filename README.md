@@ -8,6 +8,18 @@ The project explores embedded systems, inertial sensing, wireless communication 
 
 ![Project Prototype](Prototype/Prototype%20Image.jpeg)
 
+---
+
+## Working Demonstration
+
+Watch the ESP32-Based Wireless Air Mouse's working prototype in action.
+
+[<img src="Prototype/thumbnail.png" width="450" alt="ESP32-Based Wireless Air Mouse Working Prototype">](https://youtu.be/ws0H8zgZ-w4)
+
+[Watch the Complete Demonstration on YouTube](https://youtu.be/ws0H8zgZ-w4)
+
+---
+
 ## Key Features
 
 - Wireless motion-based cursor control.
@@ -134,10 +146,6 @@ The visualization uses orientation telemetry and operates separately from standa
 - Presentation control
 - Human-computer interaction
 - Real-time motion visualization
-
-## Project Demonstration
-
-[Watch Prototype Demonstration](Prototype/AirMouse%20Prototype%20Video.mov)
 
 ## Library Credits
 
